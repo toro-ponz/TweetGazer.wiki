@@ -15,16 +15,16 @@ TweetGazer by とろゝはMITライセンスの為、リポジトリをクロー
 * TweetGazer/Assets/Waves/notification01.wav
 * TweetGazer/Resources/Dictionaries/VectorImages.xaml
 
-### * TweetGazer/Common/SecretParameters.cs
+## * TweetGazer/Common/SecretParameters.cs
 このソフトウェアの非公開パラメーターを指定するファイルです。  
 [ここ](https://gist.github.com/toro-ponz/f12bee6607899650dcd25b778f018ce6)からテンプレートをコピーし、ご自分の環境に合わせて指定してください。
 
-### * TweetGazer/Assets/Images/app.ico
+## * TweetGazer/Assets/Images/app.ico
 ソフトウェアのアイコンです。
 
-### * TweetGazer/Assets/Waves/notification01.wav
+## * TweetGazer/Assets/Waves/notification01.wav
 通知音です。
 
-### * TweetGazer/Resources/Dictionaries/VectorImages.xaml
+## * TweetGazer/Resources/Dictionaries/VectorImages.xaml
 各種画像のベクターデータファイルです。  
 現在準備中
