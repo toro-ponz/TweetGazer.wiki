@@ -22,9 +22,9 @@ TweetGazer by とろゝはMITライセンスの為、リポジトリをクロー
 ## * TweetGazer/Assets/Images/app.ico
 ソフトウェアのアイコンです。
 
-## * TweetGazer/Assets/Waves/notification01.wav
+## * TweetGazer/Assets/Sounds/notification01.wav
 通知音です。
 
-## * TweetGazer/Resources/Dictionaries/VectorImages.xaml
+## * TweetGazer/Resources/Dictionaries/Application/Icons/VectorImages.xaml
 各種画像のベクターデータファイルです。  
 現在準備中
